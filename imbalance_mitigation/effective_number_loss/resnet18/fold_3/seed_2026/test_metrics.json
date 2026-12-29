@@ -1,0 +1,188 @@
+{
+  "model_name": "resnet18",
+  "display_name": "ResNet18",
+  "outer_fold": 3,
+  "seed": 2026,
+  "imbalance_strategy": "effective_ce",
+  "partition": "test",
+  "num_evaluated_samples": 420,
+  "checkpoint_path": "imbalance_mitigation/effective_ce/resnet18/fold_3/seed_2026/best_model.pth",
+  "checkpoint_epoch": 14,
+  "checkpoint_best_val_f1_macro": 0.6306447798970477,
+  "eval_loss": 0.748568895601091,
+  "metrics": {
+    "accuracy": 0.7595238095238095,
+    "balanced_accuracy": 0.6872279063812401,
+    "precision_macro": 0.6176444758944925,
+    "recall_macro": 0.6872279063812401,
+    "f1_macro": 0.6365037759126705,
+    "f1_weighted": 0.7738655733697327,
+    "roc_auc_macro_ovr": 0.9327281003183944,
+    "roc_auc_note": "Computed One-vs-Rest Macro ROC-AUC across all 7 classes.",
+    "per_class": [
+      {
+        "class_idx": 0,
+        "disease_class": "Early_blight",
+        "precision": 0.13793103448275862,
+        "recall": 0.3076923076923077,
+        "f1": 0.19047619047619047,
+        "support": 13,
+        "roc_auc_ovr": 0.772065772065772
+      },
+      {
+        "class_idx": 1,
+        "disease_class": "Healthy",
+        "precision": 0.7777777777777778,
+        "recall": 0.813953488372093,
+        "f1": 0.7954545454545454,
+        "support": 43,
+        "roc_auc_ovr": 0.9846400592190487
+      },
+      {
+        "class_idx": 2,
+        "disease_class": "Late_blight",
+        "precision": 0.4117647058823529,
+        "recall": 0.6086956521739131,
+        "f1": 0.49122807017543857,
+        "support": 23,
+        "roc_auc_ovr": 0.9343992990910086
+      },
+      {
+        "class_idx": 3,
+        "disease_class": "Leaf Miner",
+        "precision": 0.9030612244897959,
+        "recall": 0.8676470588235294,
+        "f1": 0.885,
+        "support": 204,
+        "roc_auc_ovr": 0.9584921931735658
+      },
+      {
+        "class_idx": 4,
+        "disease_class": "Magnesium Deficiency",
+        "precision": 0.7391304347826086,
+        "recall": 0.7083333333333334,
+        "f1": 0.723404255319149,
+        "support": 24,
+        "roc_auc_ovr": 0.9559132996632997
+      },
+      {
+        "class_idx": 5,
+        "disease_class": "Nitrogen Deficiency",
+        "precision": 0.5333333333333333,
+        "recall": 0.8888888888888888,
+        "f1": 0.6666666666666666,
+        "support": 9,
+        "roc_auc_ovr": 0.9889159232224926
+      },
+      {
+        "class_idx": 6,
+        "disease_class": "Spotted Wilt Virus",
+        "precision": 0.8205128205128205,
+        "recall": 0.6153846153846154,
+        "f1": 0.7032967032967034,
+        "support": 104,
+        "roc_auc_ovr": 0.9346701557935735
+      }
+    ],
+    "confusion_matrix": [
+      [
+        4,
+        1,
+        2,
+        2,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        35,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        14,
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        7,
+        8,
+        1,
+        177,
+        4,
+        1,
+        6
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        17,
+        4,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        15,
+        0,
+        16,
+        8,
+        1,
+        0,
+        64
+      ]
+    ]
+  },
+  "model_summary": {
+    "model_name": "resnet18",
+    "display_name": "ResNet18",
+    "num_classes": 7,
+    "pretrained": false,
+    "weights_identifier": "NONE (random_init)",
+    "weights_url": "",
+    "head_in_features": 512,
+    "head_out_features": 7,
+    "head_description": "fc replaced with Dropout(p)+Linear(512, num_classes)",
+    "trainable_params_phase1": 11180103,
+    "total_params": 11180103,
+    "model_size_fp32_mb": 42.64870834350586
+  },
+  "latency_benchmark": null,
+  "environment": {
+    "python_version": "3.12.6",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch_version": "2.16.0",
+    "torchvision_version": "0.29.2",
+    "cuda_available": false,
+    "mps_available": true,
+    "selected_device": "mps",
+    "cuda_version": null,
+    "cudnn_version": null,
+    "gpu_count": 0,
+    "gpu_name": null,
+    "gpu_total_vram_gb": null
+  },
+  "artifacts": {
+    "predictions_csv": "imbalance_mitigation/effective_ce/resnet18/fold_3/seed_2026/test_predictions.csv",
+    "per_class_metrics_csv": "imbalance_mitigation/effective_ce/resnet18/fold_3/seed_2026/test_per_class_metrics.csv",
+    "confusion_matrix_csv": "imbalance_mitigation/effective_ce/resnet18/fold_3/seed_2026/test_confusion_matrix.csv"
+  }
+}

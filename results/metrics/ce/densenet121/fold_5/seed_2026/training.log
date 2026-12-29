@@ -1,0 +1,33 @@
+[2026-12-26 15:24:59] [INFO] root: Environment: {"python_version": "3.11.15", "platform": "macOS-26.4.1-arm64-arm-64bit", "machine": "arm64", "torch_version": "2.16.0", "torchvision_version": "0.29.2", "cuda_available": false, "mps_available": true, "selected_device": "mps", "cuda_version": null, "cudnn_version": null, "gpu_count": 0, "gpu_name": null, "gpu_total_vram_gb": null}
+[2026-12-26 15:25:09] [INFO] root: Saved new best checkpoint (epoch=1, val_f1_macro=0.2046) -> results/metrics/ce/densenet121/densenet121_fold5_seed2026/best_model.pth
+[2026-12-26 15:25:09] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 01/15 (phase1_frozen)] lr=1.00e-03 | tr_loss=1.3671 tr_acc=53.62% | val_loss=1.0670 val_acc=62.05% val_macroF1=0.2046 *
+[2026-12-26 15:25:19] [INFO] root: Saved new best checkpoint (epoch=2, val_f1_macro=0.2551) -> results/metrics/ce/densenet121/densenet121_fold5_seed2026/best_model.pth
+[2026-12-26 15:25:19] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 02/15 (phase1_frozen)] lr=9.05e-04 | tr_loss=1.0859 tr_acc=62.21% | val_loss=0.9865 val_acc=61.34% val_macroF1=0.2551 *
+[2026-12-26 15:25:28] [INFO] root: Saved new best checkpoint (epoch=3, val_f1_macro=0.3126) -> results/metrics/ce/densenet121/densenet121_fold5_seed2026/best_model.pth
+[2026-12-26 15:25:28] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 03/15 (phase1_frozen)] lr=6.55e-04 | tr_loss=0.9723 tr_acc=67.46% | val_loss=0.9374 val_acc=62.77% val_macroF1=0.3126 *
+[2026-12-26 15:25:37] [INFO] root: Saved new best checkpoint (epoch=4, val_f1_macro=0.3708) -> results/metrics/ce/densenet121/densenet121_fold5_seed2026/best_model.pth
+[2026-12-26 15:25:37] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 04/15 (phase1_frozen)] lr=3.46e-04 | tr_loss=0.9417 tr_acc=66.27% | val_loss=0.9248 val_acc=65.39% val_macroF1=0.3708 *
+[2026-12-26 15:25:47] [INFO] root: Saved new best checkpoint (epoch=5, val_f1_macro=0.3799) -> results/metrics/ce/densenet121/densenet121_fold5_seed2026/best_model.pth
+[2026-12-26 15:25:47] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 05/15 (phase1_frozen)] lr=9.64e-05 | tr_loss=0.8973 tr_acc=67.30% | val_loss=0.9039 val_acc=65.39% val_macroF1=0.3799 *
+[2026-12-26 15:25:47] [INFO] root: Epoch 6: transitioning to Phase 2 (unfreezing full backbone & BatchNorms, lr=0.0001)
+[2026-12-26 15:26:10] [INFO] root: Saved new best checkpoint (epoch=6, val_f1_macro=0.5516) -> results/metrics/ce/densenet121/densenet121_fold5_seed2026/best_model.pth
+[2026-12-26 15:26:10] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 06/15 (phase2_finetune)] lr=1.00e-04 | tr_loss=0.8576 tr_acc=70.64% | val_loss=0.6668 val_acc=74.46% val_macroF1=0.5516 *
+[2026-12-26 15:26:34] [INFO] root: Saved new best checkpoint (epoch=7, val_f1_macro=0.5761) -> results/metrics/ce/densenet121/densenet121_fold5_seed2026/best_model.pth
+[2026-12-26 15:26:34] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 07/15 (phase2_finetune)] lr=9.76e-05 | tr_loss=0.6160 tr_acc=78.04% | val_loss=0.6501 val_acc=77.33% val_macroF1=0.5761 *
+[2026-12-26 15:26:59] [INFO] root: Saved new best checkpoint (epoch=8, val_f1_macro=0.5923) -> results/metrics/ce/densenet121/densenet121_fold5_seed2026/best_model.pth
+[2026-12-26 15:26:59] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 08/15 (phase2_finetune)] lr=9.05e-05 | tr_loss=0.4838 tr_acc=84.41% | val_loss=0.5970 val_acc=79.24% val_macroF1=0.5923 *
+[2026-12-26 15:27:24] [INFO] root: Saved new best checkpoint (epoch=9, val_f1_macro=0.6816) -> results/metrics/ce/densenet121/densenet121_fold5_seed2026/best_model.pth
+[2026-12-26 15:27:24] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 09/15 (phase2_finetune)] lr=7.94e-05 | tr_loss=0.4088 tr_acc=86.00% | val_loss=0.6086 val_acc=80.43% val_macroF1=0.6816 *
+[2026-12-26 15:27:49] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 1/10
+[2026-12-26 15:27:49] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 10/15 (phase2_finetune)] lr=6.55e-05 | tr_loss=0.3550 tr_acc=88.54% | val_loss=0.6029 val_acc=80.19% val_macroF1=0.6712
+[2026-12-26 15:28:13] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 2/10
+[2026-12-26 15:28:13] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 11/15 (phase2_finetune)] lr=5.01e-05 | tr_loss=0.2944 tr_acc=90.37% | val_loss=0.6021 val_acc=79.47% val_macroF1=0.6733
+[2026-12-26 15:28:38] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 3/10
+[2026-12-26 15:28:38] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 12/15 (phase2_finetune)] lr=3.46e-05 | tr_loss=0.2323 tr_acc=93.00% | val_loss=0.5614 val_acc=80.67% val_macroF1=0.6510
+[2026-12-26 15:29:03] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 4/10
+[2026-12-26 15:29:03] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 13/15 (phase2_finetune)] lr=2.07e-05 | tr_loss=0.2217 tr_acc=93.56% | val_loss=0.5961 val_acc=81.38% val_macroF1=0.6720
+[2026-12-26 15:29:27] [INFO] root: Saved new best checkpoint (epoch=14, val_f1_macro=0.6879) -> results/metrics/ce/densenet121/densenet121_fold5_seed2026/best_model.pth
+[2026-12-26 15:29:27] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 14/15 (phase2_finetune)] lr=9.64e-06 | tr_loss=0.1934 tr_acc=94.51% | val_loss=0.6070 val_acc=81.15% val_macroF1=0.6879 *
+[2026-12-26 15:29:51] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 1/10
+[2026-12-26 15:29:51] [INFO] root: [DenseNet121 | fold=5 | seed=2026 | ep 15/15 (phase2_finetune)] lr=2.54e-06 | tr_loss=0.1754 tr_acc=94.91% | val_loss=0.5893 val_acc=80.91% val_macroF1=0.6876
+[2026-12-26 15:29:51] [INFO] root: Training finished, verified, & checkpoint frozen (results/metrics/ce/densenet121/densenet121_fold5_seed2026/best_model.pth). Test partition was NOT evaluated during training (--skip_test_eval default). Run explicit evaluation separately: python experiment_v2/evaluate.py --model densenet121 --fold 5 --seed 2026 --imbalance_strategy ce

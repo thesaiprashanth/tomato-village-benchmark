@@ -1,0 +1,5 @@
+model_name,display_name,total_params,trainable_params_phase1,fp32_weight_mb,checkpoint_disk_mib,gmacs_224,gflops_224,mps_b1_median_ms,mps_b1_iqr_ms,mps_b1_mean_ms,mps_b1_p95_ms,mps_e2e_median_ms,mps_e2e_iqr_ms,mps_e2e_p95_ms,mps_b32_img_per_sec,cpu_b1_median_ms,cpu_b1_iqr_ms,cpu_b1_p95_ms,cpu_e2e_median_ms,cpu_e2e_iqr_ms,cpu_e2e_p95_ms
+mobilenet_v3_large,MobileNetV3-Large,4210999,4210999,16.06,16.26,0.2153,0.4306,3.183,0.327,3.198,3.593,4.266,0.319,5.154,539.1,8.462,1.217,9.71,9.11,1.319,10.273
+efficientnet_b0,EfficientNet-B0,4016515,4016515,15.32,15.6,0.3845,0.7691,4.631,0.19,4.7,4.99,5.926,0.452,6.369,327.9,14.945,1.546,17.358,16.063,4.278,30.106
+resnet18,ResNet18,11180103,11180103,42.65,42.72,1.8136,3.6271,4.385,0.111,4.413,4.588,5.717,0.623,6.449,407.3,19.669,4.075,22.2,20.053,2.081,23.89
+densenet121,DenseNet121,6961031,6961031,26.55,27.12,2.8331,5.6663,11.889,0.353,11.911,12.302,13.715,0.572,14.825,128.2,51.969,4.447,59.11,52.968,9.107,64.841

@@ -1,0 +1,15 @@
+{
+  "training_completed": true,
+  "verification_passed": true,
+  "model_name": "densenet121",
+  "outer_fold": 3,
+  "seed": 42,
+  "imbalance_strategy": "ce",
+  "total_epochs_completed": 15,
+  "best_epoch": 14,
+  "best_val_f1_macro": 0.6618383087940722,
+  "best_checkpoint": "results/metrics/ce/densenet121/densenet121_fold3_seed42/best_model.pth",
+  "best_checkpoint_sha256": "f45602cf6acb217eb066c5613697bea5ba564e0190f30e9719e1c84e7e2f6e97",
+  "training_time_minutes": 4.778525884946188,
+  "completed_utc": "2026-12-26T09:19:55.487921+00:00"
+}

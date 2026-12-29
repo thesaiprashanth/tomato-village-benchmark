@@ -1,0 +1,13 @@
+{
+  "state": "completed",
+  "pid": 8940,
+  "model_name": "efficientnet_b0",
+  "outer_fold": 4,
+  "seed": 123,
+  "imbalance_strategy": "ce",
+  "completed_epochs": 15,
+  "total_epochs_target": 15,
+  "best_epoch": 10,
+  "best_val_f1_macro": 0.6335691341282427,
+  "completed_utc": "2026-12-25T14:16:08.091941+00:00"
+}

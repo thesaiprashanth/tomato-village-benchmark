@@ -1,0 +1,13 @@
+{
+  "state": "completed",
+  "pid": 8008,
+  "model_name": "mobilenet_v3_large",
+  "outer_fold": 2,
+  "seed": 2026,
+  "imbalance_strategy": "ce",
+  "completed_epochs": 15,
+  "total_epochs_target": 15,
+  "best_epoch": 10,
+  "best_val_f1_macro": 0.6161806814606592,
+  "completed_utc": "2026-12-25T13:28:04.935533+00:00"
+}

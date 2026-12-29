@@ -1,0 +1,32 @@
+[2026-12-25 19:17:09] [INFO] root: Environment: {"python_version": "3.11.15", "platform": "macOS-26.4.1-arm64-arm-64bit", "machine": "arm64", "torch_version": "2.16.0", "torchvision_version": "0.29.2", "cuda_available": false, "mps_available": true, "selected_device": "mps", "cuda_version": null, "cudnn_version": null, "gpu_count": 0, "gpu_name": null, "gpu_total_vram_gb": null}
+[2026-12-25 19:17:14] [INFO] root: Saved new best checkpoint (epoch=1, val_f1_macro=0.3099) -> results/metrics/ce/efficientnet_b0/fold_1/seed_123/best_model.pth
+[2026-12-25 19:17:14] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 01/15 (phase1_frozen)] lr=1.00e-03 | tr_loss=1.1452 tr_acc=60.67% | val_loss=0.8848 val_acc=68.97% val_macroF1=0.3099 *
+[2026-12-25 19:17:19] [INFO] root: Saved new best checkpoint (epoch=2, val_f1_macro=0.4461) -> results/metrics/ce/efficientnet_b0/fold_1/seed_123/best_model.pth
+[2026-12-25 19:17:19] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 02/15 (phase1_frozen)] lr=9.05e-04 | tr_loss=0.8735 tr_acc=67.99% | val_loss=0.7717 val_acc=73.51% val_macroF1=0.4461 *
+[2026-12-25 19:17:24] [INFO] root: Saved new best checkpoint (epoch=3, val_f1_macro=0.4615) -> results/metrics/ce/efficientnet_b0/fold_1/seed_123/best_model.pth
+[2026-12-25 19:17:24] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 03/15 (phase1_frozen)] lr=6.55e-04 | tr_loss=0.7683 tr_acc=72.53% | val_loss=0.7367 val_acc=73.51% val_macroF1=0.4615 *
+[2026-12-25 19:17:28] [INFO] root: Saved new best checkpoint (epoch=4, val_f1_macro=0.5093) -> results/metrics/ce/efficientnet_b0/fold_1/seed_123/best_model.pth
+[2026-12-25 19:17:28] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 04/15 (phase1_frozen)] lr=3.46e-04 | tr_loss=0.7586 tr_acc=71.02% | val_loss=0.7143 val_acc=74.70% val_macroF1=0.5093 *
+[2026-12-25 19:17:33] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 05/15 (phase1_frozen)] lr=9.64e-05 | tr_loss=0.7217 tr_acc=74.92% | val_loss=0.7154 val_acc=73.51% val_macroF1=0.4934
+[2026-12-25 19:17:33] [INFO] root: Epoch 6: transitioning to Phase 2 (unfreezing full backbone & BatchNorms, lr=0.0001)
+[2026-12-25 19:17:46] [INFO] root: Saved new best checkpoint (epoch=6, val_f1_macro=0.5376) -> results/metrics/ce/efficientnet_b0/fold_1/seed_123/best_model.pth
+[2026-12-25 19:17:46] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 06/15 (phase2_finetune)] lr=1.00e-04 | tr_loss=1.0814 tr_acc=62.26% | val_loss=0.6676 val_acc=77.09% val_macroF1=0.5376 *
+[2026-12-25 19:18:00] [INFO] root: Saved new best checkpoint (epoch=7, val_f1_macro=0.6300) -> results/metrics/ce/efficientnet_b0/fold_1/seed_123/best_model.pth
+[2026-12-25 19:18:00] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 07/15 (phase2_finetune)] lr=9.76e-05 | tr_loss=0.6943 tr_acc=76.75% | val_loss=0.5881 val_acc=79.24% val_macroF1=0.6300 *
+[2026-12-25 19:18:14] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 1/10
+[2026-12-25 19:18:14] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 08/15 (phase2_finetune)] lr=9.05e-05 | tr_loss=0.5953 tr_acc=80.41% | val_loss=0.5330 val_acc=80.19% val_macroF1=0.5649
+[2026-12-25 19:18:28] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 2/10
+[2026-12-25 19:18:28] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 09/15 (phase2_finetune)] lr=7.94e-05 | tr_loss=0.4868 tr_acc=83.76% | val_loss=0.5143 val_acc=79.95% val_macroF1=0.5979
+[2026-12-25 19:18:42] [INFO] root: Saved new best checkpoint (epoch=10, val_f1_macro=0.6364) -> results/metrics/ce/efficientnet_b0/fold_1/seed_123/best_model.pth
+[2026-12-25 19:18:42] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 10/15 (phase2_finetune)] lr=6.55e-05 | tr_loss=0.4267 tr_acc=85.03% | val_loss=0.5089 val_acc=82.58% val_macroF1=0.6364 *
+[2026-12-25 19:18:55] [INFO] root: Saved new best checkpoint (epoch=11, val_f1_macro=0.6466) -> results/metrics/ce/efficientnet_b0/fold_1/seed_123/best_model.pth
+[2026-12-25 19:18:55] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 11/15 (phase2_finetune)] lr=5.01e-05 | tr_loss=0.3972 tr_acc=85.99% | val_loss=0.4869 val_acc=82.82% val_macroF1=0.6466 *
+[2026-12-25 19:19:09] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 1/10
+[2026-12-25 19:19:09] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 12/15 (phase2_finetune)] lr=3.46e-05 | tr_loss=0.3056 tr_acc=89.33% | val_loss=0.4831 val_acc=81.86% val_macroF1=0.6272
+[2026-12-25 19:19:23] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 2/10
+[2026-12-25 19:19:23] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 13/15 (phase2_finetune)] lr=2.07e-05 | tr_loss=0.3275 tr_acc=88.61% | val_loss=0.4868 val_acc=82.58% val_macroF1=0.6432
+[2026-12-25 19:19:37] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 3/10
+[2026-12-25 19:19:37] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 14/15 (phase2_finetune)] lr=9.64e-06 | tr_loss=0.3094 tr_acc=90.29% | val_loss=0.5050 val_acc=82.34% val_macroF1=0.6266
+[2026-12-25 19:19:52] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 4/10
+[2026-12-25 19:19:52] [INFO] root: [EfficientNet-B0 | fold=1 | seed=123 | ep 15/15 (phase2_finetune)] lr=2.54e-06 | tr_loss=0.3007 tr_acc=89.65% | val_loss=0.5033 val_acc=82.34% val_macroF1=0.6411
+[2026-12-25 19:19:52] [INFO] root: Training finished, verified, & checkpoint frozen (results/metrics/ce/efficientnet_b0/fold_1/seed_123/best_model.pth). Test partition was NOT evaluated during training (--skip_test_eval default). Run explicit evaluation separately: python experiment_v2/evaluate.py --model efficientnet_b0 --fold 1 --seed 123 --imbalance_strategy ce

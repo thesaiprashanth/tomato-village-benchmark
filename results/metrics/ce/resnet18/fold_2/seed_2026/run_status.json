@@ -1,0 +1,13 @@
+{
+  "state": "completed",
+  "pid": 9366,
+  "model_name": "resnet18",
+  "outer_fold": 2,
+  "seed": 2026,
+  "imbalance_strategy": "ce",
+  "completed_epochs": 15,
+  "total_epochs_target": 15,
+  "best_epoch": 12,
+  "best_val_f1_macro": 0.6123453105277308,
+  "completed_utc": "2026-12-25T14:40:18.625893+00:00"
+}

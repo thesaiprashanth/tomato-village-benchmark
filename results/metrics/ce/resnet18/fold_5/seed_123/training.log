@@ -1,0 +1,32 @@
+[2026-12-25 20:25:28] [INFO] root: Environment: {"python_version": "3.11.15", "platform": "macOS-26.4.1-arm64-arm-64bit", "machine": "arm64", "torch_version": "2.16.0", "torchvision_version": "0.29.2", "cuda_available": false, "mps_available": true, "selected_device": "mps", "cuda_version": null, "cudnn_version": null, "gpu_count": 0, "gpu_name": null, "gpu_total_vram_gb": null}
+[2026-12-25 20:25:33] [INFO] root: Saved new best checkpoint (epoch=1, val_f1_macro=0.2335) -> results/metrics/ce/resnet18/fold_5/seed_123/best_model.pth
+[2026-12-25 20:25:33] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 01/15 (phase1_frozen)] lr=1.00e-03 | tr_loss=1.3447 tr_acc=54.89% | val_loss=1.1194 val_acc=60.86% val_macroF1=0.2335 *
+[2026-12-25 20:25:37] [INFO] root: Saved new best checkpoint (epoch=2, val_f1_macro=0.2815) -> results/metrics/ce/resnet18/fold_5/seed_123/best_model.pth
+[2026-12-25 20:25:37] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 02/15 (phase1_frozen)] lr=9.05e-04 | tr_loss=1.1227 tr_acc=62.21% | val_loss=1.0041 val_acc=65.39% val_macroF1=0.2815 *
+[2026-12-25 20:25:40] [INFO] root: Saved new best checkpoint (epoch=3, val_f1_macro=0.3456) -> results/metrics/ce/resnet18/fold_5/seed_123/best_model.pth
+[2026-12-25 20:25:40] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 03/15 (phase1_frozen)] lr=6.55e-04 | tr_loss=1.0310 tr_acc=64.52% | val_loss=0.9242 val_acc=66.83% val_macroF1=0.3456 *
+[2026-12-25 20:25:44] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 04/15 (phase1_frozen)] lr=3.46e-04 | tr_loss=0.9879 tr_acc=64.68% | val_loss=0.9738 val_acc=65.63% val_macroF1=0.3438
+[2026-12-25 20:25:48] [INFO] root: Saved new best checkpoint (epoch=5, val_f1_macro=0.3835) -> results/metrics/ce/resnet18/fold_5/seed_123/best_model.pth
+[2026-12-25 20:25:48] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 05/15 (phase1_frozen)] lr=9.64e-05 | tr_loss=0.9532 tr_acc=66.51% | val_loss=0.9359 val_acc=66.35% val_macroF1=0.3835 *
+[2026-12-25 20:25:48] [INFO] root: Epoch 6: transitioning to Phase 2 (unfreezing full backbone & BatchNorms, lr=0.0001)
+[2026-12-25 20:25:57] [INFO] root: Saved new best checkpoint (epoch=6, val_f1_macro=0.4995) -> results/metrics/ce/resnet18/fold_5/seed_123/best_model.pth
+[2026-12-25 20:25:57] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 06/15 (phase2_finetune)] lr=1.00e-04 | tr_loss=0.9573 tr_acc=66.35% | val_loss=0.8662 val_acc=71.36% val_macroF1=0.4995 *
+[2026-12-25 20:26:07] [INFO] root: Saved new best checkpoint (epoch=7, val_f1_macro=0.5558) -> results/metrics/ce/resnet18/fold_5/seed_123/best_model.pth
+[2026-12-25 20:26:07] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 07/15 (phase2_finetune)] lr=9.76e-05 | tr_loss=0.6749 tr_acc=76.05% | val_loss=0.7209 val_acc=77.33% val_macroF1=0.5558 *
+[2026-12-25 20:26:16] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 1/10
+[2026-12-25 20:26:16] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 08/15 (phase2_finetune)] lr=9.05e-05 | tr_loss=0.5401 tr_acc=80.43% | val_loss=0.7091 val_acc=75.89% val_macroF1=0.5436
+[2026-12-25 20:26:26] [INFO] root: Saved new best checkpoint (epoch=9, val_f1_macro=0.5924) -> results/metrics/ce/resnet18/fold_5/seed_123/best_model.pth
+[2026-12-25 20:26:26] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 09/15 (phase2_finetune)] lr=7.94e-05 | tr_loss=0.4229 tr_acc=83.85% | val_loss=0.6462 val_acc=78.04% val_macroF1=0.5924 *
+[2026-12-25 20:26:35] [INFO] root: Saved new best checkpoint (epoch=10, val_f1_macro=0.6163) -> results/metrics/ce/resnet18/fold_5/seed_123/best_model.pth
+[2026-12-25 20:26:35] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 10/15 (phase2_finetune)] lr=6.55e-05 | tr_loss=0.3521 tr_acc=88.31% | val_loss=0.7295 val_acc=75.66% val_macroF1=0.6163 *
+[2026-12-25 20:26:45] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 1/10
+[2026-12-25 20:26:45] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 11/15 (phase2_finetune)] lr=5.01e-05 | tr_loss=0.3279 tr_acc=87.91% | val_loss=0.7047 val_acc=77.33% val_macroF1=0.6091
+[2026-12-25 20:26:54] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 2/10
+[2026-12-25 20:26:54] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 12/15 (phase2_finetune)] lr=3.46e-05 | tr_loss=0.2861 tr_acc=90.29% | val_loss=0.7348 val_acc=77.33% val_macroF1=0.6047
+[2026-12-25 20:27:04] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 3/10
+[2026-12-25 20:27:04] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 13/15 (phase2_finetune)] lr=2.07e-05 | tr_loss=0.2377 tr_acc=91.09% | val_loss=0.7084 val_acc=78.04% val_macroF1=0.6098
+[2026-12-25 20:27:14] [INFO] root: Saved new best checkpoint (epoch=14, val_f1_macro=0.6220) -> results/metrics/ce/resnet18/fold_5/seed_123/best_model.pth
+[2026-12-25 20:27:14] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 14/15 (phase2_finetune)] lr=9.64e-06 | tr_loss=0.2053 tr_acc=93.32% | val_loss=0.6978 val_acc=78.28% val_macroF1=0.6220 *
+[2026-12-25 20:27:23] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 1/10
+[2026-12-25 20:27:23] [INFO] root: [ResNet18 | fold=5 | seed=123 | ep 15/15 (phase2_finetune)] lr=2.54e-06 | tr_loss=0.2018 tr_acc=93.16% | val_loss=0.7139 val_acc=77.57% val_macroF1=0.6153
+[2026-12-25 20:27:24] [INFO] root: Training finished, verified, & checkpoint frozen (results/metrics/ce/resnet18/fold_5/seed_123/best_model.pth). Test partition was NOT evaluated during training (--skip_test_eval default). Run explicit evaluation separately: python experiment_v2/evaluate.py --model resnet18 --fold 5 --seed 123 --imbalance_strategy ce

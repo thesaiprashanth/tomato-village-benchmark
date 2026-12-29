@@ -1,0 +1,8 @@
+true\pred,Early_blight,Healthy,Late_blight,Leaf Miner,Magnesium Deficiency,Nitrogen Deficiency,Spotted Wilt Virus
+Early_blight,1,0,0,3,0,0,9
+Healthy,0,33,0,9,1,0,0
+Late_blight,0,0,7,0,0,0,15
+Leaf Miner,0,15,0,184,1,0,5
+Magnesium Deficiency,0,2,0,5,14,1,2
+Nitrogen Deficiency,0,0,1,0,2,6,0
+Spotted Wilt Virus,4,1,4,2,2,0,90

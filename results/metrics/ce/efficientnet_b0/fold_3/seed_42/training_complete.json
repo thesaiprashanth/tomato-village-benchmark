@@ -1,0 +1,15 @@
+{
+  "training_completed": true,
+  "verification_passed": true,
+  "model_name": "efficientnet_b0",
+  "outer_fold": 3,
+  "seed": 42,
+  "imbalance_strategy": "ce",
+  "total_epochs_completed": 15,
+  "best_epoch": 9,
+  "best_val_f1_macro": 0.619173566391766,
+  "best_checkpoint": "results/metrics/ce/efficientnet_b0/fold_3/seed_42/best_model.pth",
+  "best_checkpoint_sha256": "8821d52b574b08eaf8b2c7d4d2a7a90a6bd17fc1bce63bcc3bcc547864f280d1",
+  "training_time_minutes": 2.662431800365448,
+  "completed_utc": "2026-12-25T14:04:19.735332+00:00"
+}

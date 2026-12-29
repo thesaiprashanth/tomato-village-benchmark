@@ -1,0 +1,29 @@
+[2026-12-25 18:54:45] [INFO] root: Environment: {"python_version": "3.11.15", "platform": "macOS-26.4.1-arm64-arm-64bit", "machine": "arm64", "torch_version": "2.16.0", "torchvision_version": "0.29.2", "cuda_available": false, "mps_available": true, "selected_device": "mps", "cuda_version": null, "cudnn_version": null, "gpu_count": 0, "gpu_name": null, "gpu_total_vram_gb": null}
+[2026-12-25 18:54:49] [INFO] root: Saved new best checkpoint (epoch=1, val_f1_macro=0.5611) -> results/metrics/ce/mobilenet_v3_large/fold_2/seed_123/best_model.pth
+[2026-12-25 18:54:49] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 01/15 (phase1_frozen)] lr=1.00e-03 | tr_loss=0.9735 tr_acc=67.73% | val_loss=0.8000 val_acc=73.81% val_macroF1=0.5611 *
+[2026-12-25 18:54:52] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 02/15 (phase1_frozen)] lr=9.05e-04 | tr_loss=0.7607 tr_acc=73.23% | val_loss=0.8213 val_acc=70.00% val_macroF1=0.5080
+[2026-12-25 18:54:55] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 03/15 (phase1_frozen)] lr=6.55e-04 | tr_loss=0.6737 tr_acc=75.86% | val_loss=0.7300 val_acc=73.33% val_macroF1=0.5087
+[2026-12-25 18:54:58] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 04/15 (phase1_frozen)] lr=3.46e-04 | tr_loss=0.6004 tr_acc=78.96% | val_loss=0.7281 val_acc=74.52% val_macroF1=0.5376
+[2026-12-25 18:55:02] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 05/15 (phase1_frozen)] lr=9.64e-05 | tr_loss=0.5697 tr_acc=80.08% | val_loss=0.7037 val_acc=74.52% val_macroF1=0.5386
+[2026-12-25 18:55:02] [INFO] root: Epoch 6: transitioning to Phase 2 (unfreezing full backbone & BatchNorms, lr=0.0001)
+[2026-12-25 18:55:09] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 1/10
+[2026-12-25 18:55:09] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 06/15 (phase2_finetune)] lr=1.00e-04 | tr_loss=0.8920 tr_acc=68.69% | val_loss=0.9311 val_acc=67.14% val_macroF1=0.4526
+[2026-12-25 18:55:17] [INFO] root: Saved new best checkpoint (epoch=7, val_f1_macro=0.5807) -> results/metrics/ce/mobilenet_v3_large/fold_2/seed_123/best_model.pth
+[2026-12-25 18:55:17] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 07/15 (phase2_finetune)] lr=9.76e-05 | tr_loss=0.6187 tr_acc=78.01% | val_loss=0.6715 val_acc=78.10% val_macroF1=0.5807 *
+[2026-12-25 18:55:25] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 1/10
+[2026-12-25 18:55:25] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 08/15 (phase2_finetune)] lr=9.05e-05 | tr_loss=0.5349 tr_acc=80.32% | val_loss=0.6375 val_acc=78.10% val_macroF1=0.5771
+[2026-12-25 18:55:33] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 2/10
+[2026-12-25 18:55:33] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 09/15 (phase2_finetune)] lr=7.94e-05 | tr_loss=0.4236 tr_acc=84.06% | val_loss=0.6584 val_acc=76.43% val_macroF1=0.5476
+[2026-12-25 18:55:41] [INFO] root: Saved new best checkpoint (epoch=10, val_f1_macro=0.5973) -> results/metrics/ce/mobilenet_v3_large/fold_2/seed_123/best_model.pth
+[2026-12-25 18:55:41] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 10/15 (phase2_finetune)] lr=6.55e-05 | tr_loss=0.3882 tr_acc=85.82% | val_loss=0.6309 val_acc=77.38% val_macroF1=0.5973 *
+[2026-12-25 18:55:48] [INFO] root: Saved new best checkpoint (epoch=11, val_f1_macro=0.6036) -> results/metrics/ce/mobilenet_v3_large/fold_2/seed_123/best_model.pth
+[2026-12-25 18:55:48] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 11/15 (phase2_finetune)] lr=5.01e-05 | tr_loss=0.3526 tr_acc=87.49% | val_loss=0.6591 val_acc=75.95% val_macroF1=0.6036 *
+[2026-12-25 18:55:56] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 1/10
+[2026-12-25 18:55:56] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 12/15 (phase2_finetune)] lr=3.46e-05 | tr_loss=0.3495 tr_acc=86.93% | val_loss=0.6951 val_acc=75.48% val_macroF1=0.5531
+[2026-12-25 18:56:04] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 2/10
+[2026-12-25 18:56:04] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 13/15 (phase2_finetune)] lr=2.07e-05 | tr_loss=0.3043 tr_acc=88.76% | val_loss=0.7057 val_acc=75.95% val_macroF1=0.5926
+[2026-12-25 18:56:12] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 3/10
+[2026-12-25 18:56:12] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 14/15 (phase2_finetune)] lr=9.64e-06 | tr_loss=0.2665 tr_acc=91.47% | val_loss=0.7022 val_acc=75.48% val_macroF1=0.5740
+[2026-12-25 18:56:19] [INFO] root: Validation Macro F1 did not improve by >= 1.0e-04; early stopping counter 4/10
+[2026-12-25 18:56:19] [INFO] root: [MobileNetV3-Large | fold=2 | seed=123 | ep 15/15 (phase2_finetune)] lr=2.54e-06 | tr_loss=0.2840 tr_acc=89.96% | val_loss=0.6955 val_acc=75.71% val_macroF1=0.5781
+[2026-12-25 18:56:20] [INFO] root: Training finished, verified, & checkpoint frozen (results/metrics/ce/mobilenet_v3_large/fold_2/seed_123/best_model.pth). Test partition was NOT evaluated during training (--skip_test_eval default). Run explicit evaluation separately: python experiment_v2/evaluate.py --model mobilenet_v3_large --fold 2 --seed 123 --imbalance_strategy ce

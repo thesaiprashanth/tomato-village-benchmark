@@ -1,0 +1,13 @@
+{
+  "state": "completed",
+  "pid": 2452,
+  "model_name": "densenet121",
+  "outer_fold": 4,
+  "seed": 42,
+  "imbalance_strategy": "ce",
+  "completed_epochs": 15,
+  "total_epochs_target": 15,
+  "best_epoch": 15,
+  "best_val_f1_macro": 0.6730874751233145,
+  "completed_utc": "2026-12-26T09:34:28.201161+00:00"
+}

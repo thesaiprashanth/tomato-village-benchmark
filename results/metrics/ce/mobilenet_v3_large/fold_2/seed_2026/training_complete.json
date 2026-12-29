@@ -1,0 +1,15 @@
+{
+  "training_completed": true,
+  "verification_passed": true,
+  "model_name": "mobilenet_v3_large",
+  "outer_fold": 2,
+  "seed": 2026,
+  "imbalance_strategy": "ce",
+  "total_epochs_completed": 15,
+  "best_epoch": 10,
+  "best_val_f1_macro": 0.6161806814606592,
+  "best_checkpoint": "results/metrics/ce/mobilenet_v3_large/fold_2/seed_2026/best_model.pth",
+  "best_checkpoint_sha256": "60d6ccca412b6aa768d77e2cae764dd2a92340a4c25934c3d4d1cfb89d78daae",
+  "training_time_minutes": 1.5771872520446777,
+  "completed_utc": "2026-12-25T13:28:04.935533+00:00"
+}

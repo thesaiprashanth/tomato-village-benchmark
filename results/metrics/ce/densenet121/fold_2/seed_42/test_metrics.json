@@ -1,0 +1,188 @@
+{
+  "model_name": "densenet121",
+  "display_name": "DenseNet121",
+  "outer_fold": 2,
+  "seed": 42,
+  "imbalance_strategy": "ce",
+  "partition": "test",
+  "num_evaluated_samples": 419,
+  "checkpoint_path": "results/metrics/ce/densenet121/fold_2/seed_42/best_model.pth",
+  "checkpoint_epoch": 15,
+  "checkpoint_best_val_f1_macro": 0.635267433947256,
+  "eval_loss": 0.4955904576260605,
+  "metrics": {
+    "accuracy": 0.8281622911694511,
+    "balanced_accuracy": 0.6646305748218584,
+    "precision_macro": 0.7101981101981102,
+    "recall_macro": 0.6646305748218584,
+    "f1_macro": 0.6795566818410655,
+    "f1_weighted": 0.8197884398548204,
+    "roc_auc_macro_ovr": 0.9549629482791478,
+    "roc_auc_note": "Computed One-vs-Rest Macro ROC-AUC across all 7 classes.",
+    "per_class": [
+      {
+        "class_idx": 0,
+        "disease_class": "Early_blight",
+        "precision": 0.3333333333333333,
+        "recall": 0.23076923076923078,
+        "f1": 0.2727272727272727,
+        "support": 13,
+        "roc_auc_ovr": 0.8446381205001894
+      },
+      {
+        "class_idx": 1,
+        "disease_class": "Healthy",
+        "precision": 0.75,
+        "recall": 0.627906976744186,
+        "f1": 0.6835443037974683,
+        "support": 43,
+        "roc_auc_ovr": 0.9725383473527958
+      },
+      {
+        "class_idx": 2,
+        "disease_class": "Late_blight",
+        "precision": 0.6923076923076923,
+        "recall": 0.4090909090909091,
+        "f1": 0.5142857142857142,
+        "support": 22,
+        "roc_auc_ovr": 0.9481337302495993
+      },
+      {
+        "class_idx": 3,
+        "disease_class": "Leaf Miner",
+        "precision": 0.8842592592592593,
+        "recall": 0.9317073170731708,
+        "f1": 0.9073634204275535,
+        "support": 205,
+        "roc_auc_ovr": 0.9741736950079781
+      },
+      {
+        "class_idx": 4,
+        "disease_class": "Magnesium Deficiency",
+        "precision": 0.7916666666666666,
+        "recall": 0.7916666666666666,
+        "f1": 0.7916666666666666,
+        "support": 24,
+        "roc_auc_ovr": 0.9783755274261604
+      },
+      {
+        "class_idx": 5,
+        "disease_class": "Nitrogen Deficiency",
+        "precision": 0.7,
+        "recall": 0.7777777777777778,
+        "f1": 0.7368421052631579,
+        "support": 9,
+        "roc_auc_ovr": 0.9953929539295393
+      },
+      {
+        "class_idx": 6,
+        "disease_class": "Spotted Wilt Virus",
+        "precision": 0.8198198198198198,
+        "recall": 0.883495145631068,
+        "f1": 0.8504672897196262,
+        "support": 103,
+        "roc_auc_ovr": 0.971488263487772
+      }
+    ],
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        1,
+        2,
+        1,
+        0,
+        6
+      ],
+      [
+        0,
+        27,
+        0,
+        15,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        9,
+        0,
+        0,
+        2,
+        10
+      ],
+      [
+        1,
+        9,
+        0,
+        191,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        19,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        7,
+        0
+      ],
+      [
+        4,
+        0,
+        3,
+        4,
+        1,
+        0,
+        91
+      ]
+    ]
+  },
+  "model_summary": {
+    "model_name": "densenet121",
+    "display_name": "DenseNet121",
+    "num_classes": 7,
+    "pretrained": false,
+    "weights_identifier": "NONE (random_init)",
+    "weights_url": "",
+    "head_in_features": 1024,
+    "head_out_features": 7,
+    "head_description": "classifier replaced with Dropout(p)+Linear(1024, num_classes)",
+    "trainable_params_phase1": 6961031,
+    "total_params": 6961031,
+    "model_size_fp32_mb": 26.55422592163086
+  },
+  "latency_benchmark": null,
+  "environment": {
+    "python_version": "3.12.6",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch_version": "2.16.0",
+    "torchvision_version": "0.29.2",
+    "cuda_available": false,
+    "mps_available": true,
+    "selected_device": "mps",
+    "cuda_version": null,
+    "cudnn_version": null,
+    "gpu_count": 0,
+    "gpu_name": null,
+    "gpu_total_vram_gb": null
+  },
+  "artifacts": {
+    "predictions_csv": "results/metrics/ce/densenet121/fold_2/seed_42/test_predictions.csv",
+    "per_class_metrics_csv": "results/metrics/ce/densenet121/fold_2/seed_42/test_per_class_metrics.csv",
+    "confusion_matrix_csv": "results/metrics/ce/densenet121/fold_2/seed_42/test_confusion_matrix.csv"
+  }
+}

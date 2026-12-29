@@ -1,0 +1,15 @@
+{
+  "training_completed": true,
+  "verification_passed": true,
+  "model_name": "resnet18",
+  "outer_fold": 5,
+  "seed": 123,
+  "imbalance_strategy": "effective_ce",
+  "total_epochs_completed": 15,
+  "best_epoch": 13,
+  "best_val_f1_macro": 0.634174502052432,
+  "best_checkpoint": "imbalance_mitigation/effective_ce/resnet18/fold_5/seed_123/best_model.pth",
+  "best_checkpoint_sha256": "df72cd5d4762442416c52e889c4893b1935c4c1360322ec92c1e8594c81417eb",
+  "training_time_minutes": 57.092407929897306,
+  "completed_utc": "2026-12-26T21:34:44.897894+00:00"
+}

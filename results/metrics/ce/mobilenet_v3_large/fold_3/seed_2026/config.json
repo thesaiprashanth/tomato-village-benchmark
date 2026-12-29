@@ -1,0 +1,157 @@
+{
+  "config": {
+    "model_name": "mobilenet_v3_large",
+    "outer_fold": 3,
+    "seed": 2026,
+    "pretrained": true,
+    "dataset_dir": "<REPO_ROOT>/dataset",
+    "primary_manifest_csv": "manifests/cleaned_dataset.csv",
+    "cv_splits_csv": "manifests/fold_splits/cross_validation_splits.csv",
+    "runs_dir": "<REPO_ROOT>/runs_mps",
+    "num_classes": 7,
+    "img_size": 224,
+    "eval_resize_size": 256,
+    "dropout_p": 0.3,
+    "epochs": 15,
+    "frozen_epochs": 5,
+    "batch_size": 16,
+    "optimizer": "adam",
+    "lr": 0.001,
+    "fine_tune_lr": 0.0001,
+    "weight_decay": 0.0,
+    "scheduler": "cosine",
+    "eta_min_phase1": 1e-06,
+    "eta_min_phase2": 1e-07,
+    "use_amp_cuda": false,
+    "use_train_augmentation": true,
+    "crop_scale_min": 0.8,
+    "crop_scale_max": 1.0,
+    "horizontal_flip_p": 0.5,
+    "rotation_degrees": 15.0,
+    "color_jitter_brightness": 0.2,
+    "color_jitter_contrast": 0.2,
+    "color_jitter_saturation": 0.2,
+    "random_erasing_p": 0.2,
+    "freeze_backbone_bn_in_phase1": true,
+    "imbalance_strategy": "ce",
+    "effective_beta": 0.999,
+    "early_stopping_patience": 10,
+    "early_stopping_delta": 0.0001,
+    "early_stopping_monitor": "val_f1_macro",
+    "early_stopping_start_epoch": 6,
+    "num_workers": 0,
+    "deterministic": true,
+    "device_preference": "mps",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "notes": {
+      "manuscript_and_protocol_settings": "Epochs=15, frozen_epochs=5, phase2=10, batch_size=16, Adam(lr1=1e-3, lr2=1e-4), CosineAnnealingLR(eta_min1=1e-6, eta_min2=1e-7), dropout_p=0.3 (preserving MobileNetV3-Large canonical 960->1280 projection head), img_size=224, eval_resize=256, seeds=[42, 123, 2026].",
+      "weight_decay": "APPROVED (Prompt 7): Locked to 0.0 (matching implicit PyTorch Adam default in original train.py).",
+      "early_stopping_patience": "APPROVED (Prompt 7): Locked to 10 (updated from original patience=5 per Protocol Section 5.2).",
+      "early_stopping_start_epoch": "APPROVED (Prompt 7): Locked to 6 (Phase 2 start), ensuring full 15-epoch evaluation across models.",
+      "batchnorm_phase1_behavior": "APPROVED (Prompt 7): Backbone BatchNorm layers remain in eval() mode throughout Phase 1 (epochs 1..5) so running_mean/running_var do not drift; restored to train() in Phase 2.",
+      "imbalance_strategy": "APPROVED (Prompt 7): Primary benchmark uses 'ce' (ordinary CrossEntropyLoss). 'effective_ce' (beta=0.999) is retained strictly as a separate controlled ablation; weighted_ce and weighted_sampler are excluded.",
+      "test_set_isolation": "APPROVED (Prompt 7): Training does not automatically evaluate test partitions (--skip_test_eval default); evaluation runs only via evaluate.py after the checkpoint is frozen.",
+      "num_workers": "APPROVED (Prompt 7): Locked to 0 for single-process determinism.",
+      "precision": "LOCKED FP32 DEFAULT: FP32 training by default across CUDA, MPS, and CPU. CUDA AMP (use_amp_cuda) defaults to False and is active only if explicitly enabled."
+    }
+  },
+  "environment": {
+    "python_version": "3.11.15",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch_version": "2.16.0",
+    "torchvision_version": "0.29.2",
+    "cuda_available": false,
+    "mps_available": true,
+    "selected_device": "mps",
+    "cuda_version": null,
+    "cudnn_version": null,
+    "gpu_count": 0,
+    "gpu_name": null,
+    "gpu_total_vram_gb": null
+  },
+  "model_summary": {
+    "model_name": "mobilenet_v3_large",
+    "display_name": "MobileNetV3-Large",
+    "num_classes": 7,
+    "pretrained": true,
+    "weights_identifier": "MobileNet_V3_Large_Weights.IMAGENET1K_V2",
+    "weights_url": "https://download.pytorch.org/models/mobilenet_v3_large-5c1a4163.pth",
+    "head_in_features": 1280,
+    "head_out_features": 7,
+    "head_description": "classifier[0..2] retained (960->1280 Hardswish+Dropout(0.2)), classifier[3] replaced with Dropout(p)+Linear(1280, num_classes)",
+    "trainable_params_phase1": 1239047,
+    "total_params": 4210999,
+    "model_size_fp32_mb": 16.06368637084961
+  },
+  "partition_summary": {
+    "train": {
+      "num_images": 1256,
+      "num_groups": 1183,
+      "class_image_counts": {
+        "Early_blight": 37,
+        "Healthy": 130,
+        "Late_blight": 68,
+        "Leaf Miner": 615,
+        "Magnesium Deficiency": 70,
+        "Nitrogen Deficiency": 27,
+        "Spotted Wilt Virus": 309
+      },
+      "class_group_counts": {
+        "Early_blight": 34,
+        "Healthy": 119,
+        "Late_blight": 60,
+        "Leaf Miner": 583,
+        "Magnesium Deficiency": 64,
+        "Nitrogen Deficiency": 27,
+        "Spotted Wilt Virus": 296
+      }
+    },
+    "val": {
+      "num_images": 418,
+      "num_groups": 392,
+      "class_image_counts": {
+        "Early_blight": 12,
+        "Healthy": 43,
+        "Late_blight": 22,
+        "Leaf Miner": 205,
+        "Magnesium Deficiency": 23,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 104
+      },
+      "class_group_counts": {
+        "Early_blight": 12,
+        "Healthy": 40,
+        "Late_blight": 19,
+        "Leaf Miner": 193,
+        "Magnesium Deficiency": 21,
+        "Nitrogen Deficiency": 8,
+        "Spotted Wilt Virus": 99
+      }
+    },
+    "test": {
+      "num_images": 420,
+      "num_groups": 395,
+      "class_image_counts": {
+        "Early_blight": 13,
+        "Healthy": 43,
+        "Late_blight": 23,
+        "Leaf Miner": 204,
+        "Magnesium Deficiency": 24,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 104
+      },
+      "class_group_counts": {
+        "Early_blight": 12,
+        "Healthy": 39,
+        "Late_blight": 20,
+        "Leaf Miner": 193,
+        "Magnesium Deficiency": 23,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 99
+      }
+    }
+  },
+  "train_class_weights": null
+}
