@@ -1,0 +1,304 @@
+{
+  "num_potassium_images": 9,
+  "num_clusters": 8,
+  "models": {
+    "mobilenet_v3_large": {
+      "display_name": "MobileNetV3-Large",
+      "closed_set_misrouting_45preds": {
+        "Nitrogen Deficiency": 20,
+        "Magnesium Deficiency": 16,
+        "Spotted Wilt Virus": 6,
+        "Leaf Miner": 3
+      },
+      "closed_set_mean_false_confidence": 0.7932,
+      "closed_set_min_max_confidence": [
+        0.3991,
+        0.9993
+      ],
+      "fold1_examples": [
+        {
+          "image_id": "EXPL_0001",
+          "cluster": "POT_GRP_0001",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.6412
+        },
+        {
+          "image_id": "EXPL_0002",
+          "cluster": "POT_GRP_0002",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.9061
+        },
+        {
+          "image_id": "EXPL_0003",
+          "cluster": "POT_GRP_0003",
+          "pred_class": "Spotted Wilt Virus",
+          "confidence": 0.7635
+        },
+        {
+          "image_id": "EXPL_0004",
+          "cluster": "POT_GRP_0004",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.6429
+        },
+        {
+          "image_id": "EXPL_0005",
+          "cluster": "POT_GRP_0007",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.8038
+        },
+        {
+          "image_id": "EXPL_0006",
+          "cluster": "POT_GRP_0008",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.9424
+        },
+        {
+          "image_id": "EXPL_0007",
+          "cluster": "POT_GRP_0004",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.971
+        },
+        {
+          "image_id": "EXPL_0008",
+          "cluster": "POT_GRP_0005",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.991
+        },
+        {
+          "image_id": "EXPL_0009",
+          "cluster": "POT_GRP_0006",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.7686
+        }
+      ],
+      "loco_8class_potassium_recall_mean": 0.2222,
+      "loco_8class_potassium_recall_sd": 0.1111,
+      "loco_8class_macro_f1_mean": 0.56,
+      "loco_8class_overall_acc_mean": 0.7505
+    },
+    "efficientnet_b0": {
+      "display_name": "EfficientNet-B0",
+      "closed_set_misrouting_45preds": {
+        "Magnesium Deficiency": 18,
+        "Spotted Wilt Virus": 8,
+        "Nitrogen Deficiency": 17,
+        "Leaf Miner": 1,
+        "Late_blight": 1
+      },
+      "closed_set_mean_false_confidence": 0.6752,
+      "closed_set_min_max_confidence": [
+        0.3998,
+        0.9643
+      ],
+      "fold1_examples": [
+        {
+          "image_id": "EXPL_0001",
+          "cluster": "POT_GRP_0001",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.5651
+        },
+        {
+          "image_id": "EXPL_0002",
+          "cluster": "POT_GRP_0002",
+          "pred_class": "Spotted Wilt Virus",
+          "confidence": 0.4646
+        },
+        {
+          "image_id": "EXPL_0003",
+          "cluster": "POT_GRP_0003",
+          "pred_class": "Spotted Wilt Virus",
+          "confidence": 0.6571
+        },
+        {
+          "image_id": "EXPL_0004",
+          "cluster": "POT_GRP_0004",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.643
+        },
+        {
+          "image_id": "EXPL_0005",
+          "cluster": "POT_GRP_0007",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.8555
+        },
+        {
+          "image_id": "EXPL_0006",
+          "cluster": "POT_GRP_0008",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.5162
+        },
+        {
+          "image_id": "EXPL_0007",
+          "cluster": "POT_GRP_0004",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.6687
+        },
+        {
+          "image_id": "EXPL_0008",
+          "cluster": "POT_GRP_0005",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.9543
+        },
+        {
+          "image_id": "EXPL_0009",
+          "cluster": "POT_GRP_0006",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.7561
+        }
+      ],
+      "loco_8class_potassium_recall_mean": 0.2667,
+      "loco_8class_potassium_recall_sd": 0.1491,
+      "loco_8class_macro_f1_mean": 0.5596,
+      "loco_8class_overall_acc_mean": 0.7521
+    },
+    "resnet18": {
+      "display_name": "ResNet18",
+      "closed_set_misrouting_45preds": {
+        "Magnesium Deficiency": 20,
+        "Spotted Wilt Virus": 7,
+        "Nitrogen Deficiency": 15,
+        "Leaf Miner": 2,
+        "Early_blight": 1
+      },
+      "closed_set_mean_false_confidence": 0.7779,
+      "closed_set_min_max_confidence": [
+        0.4091,
+        0.9982
+      ],
+      "fold1_examples": [
+        {
+          "image_id": "EXPL_0001",
+          "cluster": "POT_GRP_0001",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.5811
+        },
+        {
+          "image_id": "EXPL_0002",
+          "cluster": "POT_GRP_0002",
+          "pred_class": "Spotted Wilt Virus",
+          "confidence": 0.9773
+        },
+        {
+          "image_id": "EXPL_0003",
+          "cluster": "POT_GRP_0003",
+          "pred_class": "Spotted Wilt Virus",
+          "confidence": 0.562
+        },
+        {
+          "image_id": "EXPL_0004",
+          "cluster": "POT_GRP_0004",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.954
+        },
+        {
+          "image_id": "EXPL_0005",
+          "cluster": "POT_GRP_0007",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.7281
+        },
+        {
+          "image_id": "EXPL_0006",
+          "cluster": "POT_GRP_0008",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.6416
+        },
+        {
+          "image_id": "EXPL_0007",
+          "cluster": "POT_GRP_0004",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.8891
+        },
+        {
+          "image_id": "EXPL_0008",
+          "cluster": "POT_GRP_0005",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.8538
+        },
+        {
+          "image_id": "EXPL_0009",
+          "cluster": "POT_GRP_0006",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.649
+        }
+      ],
+      "loco_8class_potassium_recall_mean": 0.3778,
+      "loco_8class_potassium_recall_sd": 0.2304,
+      "loco_8class_macro_f1_mean": 0.5778,
+      "loco_8class_overall_acc_mean": 0.7728
+    },
+    "densenet121": {
+      "display_name": "DenseNet121",
+      "closed_set_misrouting_45preds": {
+        "Nitrogen Deficiency": 24,
+        "Spotted Wilt Virus": 3,
+        "Leaf Miner": 5,
+        "Magnesium Deficiency": 13
+      },
+      "closed_set_mean_false_confidence": 0.8201,
+      "closed_set_min_max_confidence": [
+        0.4325,
+        0.9902
+      ],
+      "fold1_examples": [
+        {
+          "image_id": "EXPL_0001",
+          "cluster": "POT_GRP_0001",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.7716
+        },
+        {
+          "image_id": "EXPL_0002",
+          "cluster": "POT_GRP_0002",
+          "pred_class": "Spotted Wilt Virus",
+          "confidence": 0.9105
+        },
+        {
+          "image_id": "EXPL_0003",
+          "cluster": "POT_GRP_0003",
+          "pred_class": "Leaf Miner",
+          "confidence": 0.8305
+        },
+        {
+          "image_id": "EXPL_0004",
+          "cluster": "POT_GRP_0004",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.5354
+        },
+        {
+          "image_id": "EXPL_0005",
+          "cluster": "POT_GRP_0007",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.6476
+        },
+        {
+          "image_id": "EXPL_0006",
+          "cluster": "POT_GRP_0008",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.7997
+        },
+        {
+          "image_id": "EXPL_0007",
+          "cluster": "POT_GRP_0004",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.7958
+        },
+        {
+          "image_id": "EXPL_0008",
+          "cluster": "POT_GRP_0005",
+          "pred_class": "Magnesium Deficiency",
+          "confidence": 0.8489
+        },
+        {
+          "image_id": "EXPL_0009",
+          "cluster": "POT_GRP_0006",
+          "pred_class": "Nitrogen Deficiency",
+          "confidence": 0.4902
+        }
+      ],
+      "loco_8class_potassium_recall_mean": 0.1778,
+      "loco_8class_potassium_recall_sd": 0.1267,
+      "loco_8class_macro_f1_mean": 0.5795,
+      "loco_8class_overall_acc_mean": 0.7848
+    }
+  }
+}

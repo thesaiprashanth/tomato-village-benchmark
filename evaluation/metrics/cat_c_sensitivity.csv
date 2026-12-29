@@ -1,0 +1,5 @@
+model_name,display_name,n_full,n_excl_cat_c,n_cat_c_images,acc_full,acc_excl_cat_c,f1_full,f1_excl_cat_c,multi_image_clusters,intra_cluster_pairs,intra_cluster_pred_agreement
+mobilenet_v3_large,MobileNetV3-Large,2094,2015,79,0.7994,0.7985,0.6321,0.6312,119,130,0.8769
+efficientnet_b0,EfficientNet-B0,2094,2015,79,0.8109,0.8099,0.6394,0.6398,119,130,0.8923
+resnet18,ResNet18,2094,2015,79,0.8052,0.8035,0.6516,0.649,119,130,0.9308
+densenet121,DenseNet121,2094,2015,79,0.8171,0.8159,0.6697,0.6688,119,130,0.9385

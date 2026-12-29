@@ -1,0 +1,139 @@
+{
+  "foreground_cam_audit": {
+    "mobilenet_v3_large": {
+      "display_name": "MobileNetV3-Large",
+      "n_correct": 331,
+      "n_wrong": 88,
+      "mean_leaf_cam_share_correct": 0.8312,
+      "mean_leaf_cam_share_wrong": 0.7933,
+      "mean_enrichment_correct": 2.243,
+      "mean_enrichment_wrong": 2.21
+    },
+    "efficientnet_b0": {
+      "display_name": "EfficientNet-B0",
+      "n_correct": 329,
+      "n_wrong": 90,
+      "mean_leaf_cam_share_correct": 0.7785,
+      "mean_leaf_cam_share_wrong": 0.6823,
+      "mean_enrichment_correct": 2.062,
+      "mean_enrichment_wrong": 1.866
+    },
+    "resnet18": {
+      "display_name": "ResNet18",
+      "n_correct": 334,
+      "n_wrong": 85,
+      "mean_leaf_cam_share_correct": 0.6959,
+      "mean_leaf_cam_share_wrong": 0.684,
+      "mean_enrichment_correct": 1.797,
+      "mean_enrichment_wrong": 1.787
+    },
+    "densenet121": {
+      "display_name": "DenseNet121",
+      "n_correct": 336,
+      "n_wrong": 83,
+      "mean_leaf_cam_share_correct": 0.7124,
+      "mean_leaf_cam_share_wrong": 0.6953,
+      "mean_enrichment_correct": 1.843,
+      "mean_enrichment_wrong": 1.824
+    }
+  },
+  "panel_samples": [
+    {
+      "image_id": "PRIM_0022",
+      "status": "Correct",
+      "true_class": "Early_blight",
+      "model": "densenet121",
+      "pred_class": "Early_blight",
+      "confidence": 0.7977
+    },
+    {
+      "image_id": "PRIM_0022",
+      "status": "Correct",
+      "true_class": "Early_blight",
+      "model": "mobilenet_v3_large",
+      "pred_class": "Spotted Wilt Virus",
+      "confidence": 0.5793
+    },
+    {
+      "image_id": "PRIM_0911",
+      "status": "Correct",
+      "true_class": "Leaf Miner",
+      "model": "densenet121",
+      "pred_class": "Leaf Miner",
+      "confidence": 0.9965
+    },
+    {
+      "image_id": "PRIM_0911",
+      "status": "Correct",
+      "true_class": "Leaf Miner",
+      "model": "mobilenet_v3_large",
+      "pred_class": "Leaf Miner",
+      "confidence": 0.9994
+    },
+    {
+      "image_id": "PRIM_1595",
+      "status": "Correct",
+      "true_class": "Spotted Wilt Virus",
+      "model": "densenet121",
+      "pred_class": "Spotted Wilt Virus",
+      "confidence": 0.98
+    },
+    {
+      "image_id": "PRIM_1595",
+      "status": "Correct",
+      "true_class": "Spotted Wilt Virus",
+      "model": "mobilenet_v3_large",
+      "pred_class": "Spotted Wilt Virus",
+      "confidence": 0.8423
+    },
+    {
+      "image_id": "PRIM_0122",
+      "status": "Misclassified",
+      "true_class": "Healthy",
+      "model": "densenet121",
+      "pred_class": "Leaf Miner",
+      "confidence": 0.9936
+    },
+    {
+      "image_id": "PRIM_0122",
+      "status": "Misclassified",
+      "true_class": "Healthy",
+      "model": "mobilenet_v3_large",
+      "pred_class": "Leaf Miner",
+      "confidence": 0.999
+    },
+    {
+      "image_id": "PRIM_2035",
+      "status": "Misclassified",
+      "true_class": "Spotted Wilt Virus",
+      "model": "densenet121",
+      "pred_class": "Late_blight",
+      "confidence": 0.9875
+    },
+    {
+      "image_id": "PRIM_2035",
+      "status": "Misclassified",
+      "true_class": "Spotted Wilt Virus",
+      "model": "mobilenet_v3_large",
+      "pred_class": "Late_blight",
+      "confidence": 0.9657
+    },
+    {
+      "image_id": "PRIM_0345",
+      "status": "Misclassified",
+      "true_class": "Late_blight",
+      "model": "densenet121",
+      "pred_class": "Spotted Wilt Virus",
+      "confidence": 0.969
+    },
+    {
+      "image_id": "PRIM_0345",
+      "status": "Misclassified",
+      "true_class": "Late_blight",
+      "model": "mobilenet_v3_large",
+      "pred_class": "Spotted Wilt Virus",
+      "confidence": 0.9904
+    }
+  ],
+  "grid_path": "evaluation/gradcam_samples/gradcam_fold1_comparison.png"
+}
