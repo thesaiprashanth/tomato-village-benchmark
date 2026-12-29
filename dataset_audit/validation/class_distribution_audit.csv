@@ -1,0 +1,9 @@
+disease_class,raw_train,raw_val,raw_test,raw_total,unique_base_stems,leaked_base_stems,test_images_leaked_via_stem,unique_burst_clusters,leaked_burst_clusters
+Early_blight,347,99,50,496,62,60,50,58,56
+Healthy,151,43,22,216,216,0,0,201,5
+Late_blight,632,180,92,904,113,107,92,102,97
+Leaf Miner,716,204,104,1024,1024,0,0,992,16
+Magnesium Deficiency,654,187,95,936,117,109,95,108,100
+Nitrogen Deficiency,251,72,37,360,45,43,37,44,42
+Pottassium Deficiency,50,14,8,72,9,8,8,8,7
+Spotted Wilt Virus,361,103,53,517,517,0,0,504,5

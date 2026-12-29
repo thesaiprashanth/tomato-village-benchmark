@@ -1,0 +1,351 @@
+{
+  "script_version": "1.0.0",
+  "generated_utc": "2026-12-23T12:08:17.865297+00:00",
+  "approved_design": "Alternative C (7-class leakage-free primary benchmark + separate exploratory Potassium Deficiency manifest)",
+  "source_audit_inputs": {
+    "source_image_groups.csv": {
+      "path": "<REPO_ROOT>/dataset_audit/source_image_groups.csv",
+      "sha256": "eac4d155f0d14f200e8b7fa4ce03ead31d97652cfb2bd144340ad40de8aa01b4"
+    },
+    "class_distribution_audit.csv": {
+      "path": "<REPO_ROOT>/dataset_audit/class_distribution_audit.csv",
+      "sha256": "5d43cfe05634b1fadf78e9b00dfcae57810bb5aa172b01a51f4a1c01d5ed6132"
+    },
+    "suspected_duplicate_pairs.csv": {
+      "path": "<REPO_ROOT>/dataset_audit/suspected_duplicate_pairs.csv",
+      "sha256": "aa638731bfb506210396f1a77ba11e84321ea24ea8b84729e1cf85c0d65d2471"
+    }
+  },
+  "dataset_counts": {
+    "disk_total_image_files": 4525,
+    "disk_non_image_files": 1,
+    "total_original_photographs": 2103,
+    "excluded_offline_augmented_variants": 2422,
+    "primary_original_images": 2094,
+    "exploratory_original_images": 9
+  },
+  "group_counts": {
+    "total_cat_a_b_burst_clusters": 2017,
+    "primary_cat_a_b_burst_clusters": 2009,
+    "primary_cat_a_b_c_conservative_groups": 1970,
+    "exploratory_cat_a_b_c_conservative_groups": 8,
+    "cat_c_borderline_pairs_merged": 40,
+    "cat_c_pairs_by_class": {
+      "Healthy": 3,
+      "Late_blight": 4,
+      "Leaf Miner": 23,
+      "Spotted Wilt Virus": 10
+    }
+  },
+  "cat_c_grouping_policy": "Conservative Cat A+B+C union: all Cat A+B burst clusters connected by Unverified_Borderline (Cat_C) pairs (40 pairs total) are merged into single conservative_group_id connected components so zero borderline burst re-captures can cross fold boundaries.",
+  "excluded_classes": {
+    "Pottassium Deficiency": {
+      "normalized_label": "Potassium Deficiency",
+      "original_images": 9,
+      "conservative_groups": 8,
+      "reason": "Insufficient independent source clusters (n=8 burst clusters, 9 original photos) for statistically powered 5-fold grouped validation/early stopping; isolated into potassium_exploratory_manifest.csv per Alternative C.",
+      "exploratory_manifest": "manifests/potassium_exploratory_manifest.csv"
+    }
+  },
+  "label_normalization": {
+    "Early_blight": "Early Blight",
+    "Healthy": "Healthy",
+    "Late_blight": "Late Blight",
+    "Leaf Miner": "Leaf Miner",
+    "Magnesium Deficiency": "Magnesium Deficiency",
+    "Nitrogen Deficiency": "Nitrogen Deficiency",
+    "Pottassium Deficiency": "Potassium Deficiency",
+    "Spotted Wilt Virus": "Spotted Wilt Virus"
+  },
+  "cv_configuration": {
+    "splitter": "sklearn.model_selection.StratifiedGroupKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "group_column": "conservative_group_id",
+    "target_column": "disease_class",
+    "rotation_rule": "outer_fold k: test = fold k, val = cyclic (k % 5) + 1, train = remaining 3 folds",
+    "planned_training_seeds": [
+      42,
+      123,
+      2026
+    ],
+    "note_on_seeds": "Same fixed 5-fold assignments are used across all architectures and all training seeds."
+  },
+  "primary_class_distribution": {
+    "Early_blight": {
+      "normalized_class": "Early Blight",
+      "images": 62,
+      "cat_a_b_burst_clusters": 58,
+      "conservative_groups": 58
+    },
+    "Healthy": {
+      "normalized_class": "Healthy",
+      "images": 216,
+      "cat_a_b_burst_clusters": 201,
+      "conservative_groups": 198
+    },
+    "Late_blight": {
+      "normalized_class": "Late Blight",
+      "images": 113,
+      "cat_a_b_burst_clusters": 102,
+      "conservative_groups": 99
+    },
+    "Leaf Miner": {
+      "normalized_class": "Leaf Miner",
+      "images": 1024,
+      "cat_a_b_burst_clusters": 992,
+      "conservative_groups": 969
+    },
+    "Magnesium Deficiency": {
+      "normalized_class": "Magnesium Deficiency",
+      "images": 117,
+      "cat_a_b_burst_clusters": 108,
+      "conservative_groups": 108
+    },
+    "Nitrogen Deficiency": {
+      "normalized_class": "Nitrogen Deficiency",
+      "images": 45,
+      "cat_a_b_burst_clusters": 44,
+      "conservative_groups": 44
+    },
+    "Spotted Wilt Virus": {
+      "normalized_class": "Spotted Wilt Virus",
+      "images": 517,
+      "cat_a_b_burst_clusters": 504,
+      "conservative_groups": 494
+    }
+  },
+  "fold_summary": {
+    "1": {
+      "images": 419,
+      "conservative_groups": 395,
+      "per_class_images": {
+        "Early_blight": 12,
+        "Healthy": 44,
+        "Late_blight": 23,
+        "Leaf Miner": 205,
+        "Magnesium Deficiency": 23,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 103
+      },
+      "per_class_groups": {
+        "Early_blight": 11,
+        "Healthy": 41,
+        "Late_blight": 20,
+        "Leaf Miner": 195,
+        "Magnesium Deficiency": 21,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 98
+      }
+    },
+    "2": {
+      "images": 419,
+      "conservative_groups": 394,
+      "per_class_images": {
+        "Early_blight": 13,
+        "Healthy": 43,
+        "Late_blight": 22,
+        "Leaf Miner": 205,
+        "Magnesium Deficiency": 24,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 103
+      },
+      "per_class_groups": {
+        "Early_blight": 12,
+        "Healthy": 39,
+        "Late_blight": 19,
+        "Leaf Miner": 194,
+        "Magnesium Deficiency": 22,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 99
+      }
+    },
+    "3": {
+      "images": 420,
+      "conservative_groups": 395,
+      "per_class_images": {
+        "Early_blight": 13,
+        "Healthy": 43,
+        "Late_blight": 23,
+        "Leaf Miner": 204,
+        "Magnesium Deficiency": 24,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 104
+      },
+      "per_class_groups": {
+        "Early_blight": 12,
+        "Healthy": 39,
+        "Late_blight": 20,
+        "Leaf Miner": 193,
+        "Magnesium Deficiency": 23,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 99
+      }
+    },
+    "4": {
+      "images": 418,
+      "conservative_groups": 392,
+      "per_class_images": {
+        "Early_blight": 12,
+        "Healthy": 43,
+        "Late_blight": 22,
+        "Leaf Miner": 205,
+        "Magnesium Deficiency": 23,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 104
+      },
+      "per_class_groups": {
+        "Early_blight": 12,
+        "Healthy": 40,
+        "Late_blight": 19,
+        "Leaf Miner": 193,
+        "Magnesium Deficiency": 21,
+        "Nitrogen Deficiency": 8,
+        "Spotted Wilt Virus": 99
+      }
+    },
+    "5": {
+      "images": 418,
+      "conservative_groups": 394,
+      "per_class_images": {
+        "Early_blight": 12,
+        "Healthy": 43,
+        "Late_blight": 23,
+        "Leaf Miner": 205,
+        "Magnesium Deficiency": 23,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 103
+      },
+      "per_class_groups": {
+        "Early_blight": 11,
+        "Healthy": 39,
+        "Late_blight": 21,
+        "Leaf Miner": 194,
+        "Magnesium Deficiency": 21,
+        "Nitrogen Deficiency": 9,
+        "Spotted Wilt Virus": 99
+      }
+    }
+  },
+  "outer_rotation_summary": {
+    "1": {
+      "test_fold": 1,
+      "val_fold": 2,
+      "train_folds": [
+        3,
+        4,
+        5
+      ],
+      "train_images": 1256,
+      "val_images": 419,
+      "test_images": 419,
+      "train_groups": 1181,
+      "val_groups": 394,
+      "test_groups": 395,
+      "group_overlap": 0
+    },
+    "2": {
+      "test_fold": 2,
+      "val_fold": 3,
+      "train_folds": [
+        1,
+        4,
+        5
+      ],
+      "train_images": 1255,
+      "val_images": 420,
+      "test_images": 419,
+      "train_groups": 1181,
+      "val_groups": 395,
+      "test_groups": 394,
+      "group_overlap": 0
+    },
+    "3": {
+      "test_fold": 3,
+      "val_fold": 4,
+      "train_folds": [
+        1,
+        2,
+        5
+      ],
+      "train_images": 1256,
+      "val_images": 418,
+      "test_images": 420,
+      "train_groups": 1183,
+      "val_groups": 392,
+      "test_groups": 395,
+      "group_overlap": 0
+    },
+    "4": {
+      "test_fold": 4,
+      "val_fold": 5,
+      "train_folds": [
+        1,
+        2,
+        3
+      ],
+      "train_images": 1258,
+      "val_images": 418,
+      "test_images": 418,
+      "train_groups": 1184,
+      "val_groups": 394,
+      "test_groups": 392,
+      "group_overlap": 0
+    },
+    "5": {
+      "test_fold": 5,
+      "val_fold": 1,
+      "train_folds": [
+        2,
+        3,
+        4
+      ],
+      "train_images": 1257,
+      "val_images": 419,
+      "test_images": 418,
+      "train_groups": 1181,
+      "val_groups": 395,
+      "test_groups": 394,
+      "group_overlap": 0
+    }
+  },
+  "validation_passed": true,
+  "validation_checks": [
+    {
+      "check": "All primary & exploratory manifest files exist on disk",
+      "passed": true,
+      "detail": "missing_primary=0, missing_exploratory=0"
+    },
+    {
+      "check": "No offline augmented variants (_1.._7) in primary or exploratory manifest",
+      "passed": true,
+      "detail": "bad_primary=0, bad_exploratory=0"
+    },
+    {
+      "check": "No Pottassium Deficiency image appears in primary manifest, folds, or CV splits",
+      "passed": true,
+      "detail": "primary=0, folds=0, cv=0"
+    },
+    {
+      "check": "Every original image accounted for exactly once; all offline augmentations excluded",
+      "passed": true,
+      "detail": "primary=2094, exploratory=9, total_originals=2103 (audit=2103), excluded_variants=2422, disk_images=4525"
+    },
+    {
+      "check": "Every conservative group belongs to exactly one fold",
+      "passed": true,
+      "detail": "unique_primary_groups=1970, multi_fold_violations=0"
+    },
+    {
+      "check": "All 5 rotations assign every primary image to exactly 1 partition with 0 group leakage",
+      "passed": true,
+      "detail": "leakage_total=0, partition_errors=0"
+    },
+    {
+      "check": "Image and group counts match forensic audit expectations",
+      "passed": true,
+      "detail": "primary_imgs=2094 (exp 2094), primary_groups=1970 (exp 1970), exploratory_imgs=9 (exp 9), exploratory_groups=8 (exp 8), excluded_variants=2422 (exp 2422)"
+    }
+  ]
+}
