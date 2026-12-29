@@ -1,0 +1,14 @@
+{
+    "model_name": "resnet18",
+    "display_name": "ResNet18",
+    "epochs": 15,
+    "frozen_epochs": 5,
+    "batch_size": 16,
+    "lr": 0.001,
+    "fine_tune_lr": 0.0001,
+    "seed": 42,
+    "training_time_minutes": 19.25763394832611,
+    "best_val_f1": 0.9069603965190111,
+    "total_parameters": 11180616,
+    "model_size_mb": 42.650665283203125
+}

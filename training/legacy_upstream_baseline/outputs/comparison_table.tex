@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{Performance Comparison of Deep Learning Architectures on Tomato-Village Dataset}
+\label{tab:model_comparison}
+\begin{tabular}{lcccccc}
+\hline
+\textbf{Model} & \textbf{Accuracy (\%)} & \textbf{Precision} & \textbf{Recall} & \textbf{Macro F1} & \textbf{Parameters (M)} & \textbf{Size (MB)} & \textbf{Latency (ms)} \\
+\hline
+MobileNetV3-Large & 92.41\% & 0.9349 & 0.8893 & \textbf{0.9073} & 4.21M & 16.07 & 1.98 ms \\
+EfficientNet-B0 & 93.06\% & 0.9269 & 0.8861 & \textbf{0.9005} & 4.02M & 15.33 & 3.45 ms \\
+ResNet18 & 91.54\% & 0.9130 & 0.8766 & \textbf{0.8915} & 11.18M & 42.65 & 1.30 ms \\
+DenseNet121 & 90.67\% & 0.9040 & 0.8785 & \textbf{0.8853} & 6.96M & 26.56 & 7.88 ms \\
+\hline
+\end{tabular}
+\end{table*}

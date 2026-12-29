@@ -1,0 +1,14 @@
+{
+    "model_name": "mobilenet_v3_large",
+    "display_name": "MobileNetV3-Large",
+    "epochs": 15,
+    "frozen_epochs": 5,
+    "batch_size": 16,
+    "lr": 0.001,
+    "fine_tune_lr": 0.0001,
+    "seed": 42,
+    "training_time_minutes": 19.225899831453958,
+    "best_val_f1": 0.9265867478531984,
+    "total_parameters": 4212280,
+    "model_size_mb": 16.068572998046875
+}
