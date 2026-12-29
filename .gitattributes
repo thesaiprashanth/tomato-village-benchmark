@@ -1,0 +1,14 @@
+# Normalize line endings for cross-platform reproducibility
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.cff text eol=lf
+*.txt text eol=lf
+
+# Binary media and documents
+*.png binary
+*.pdf binary

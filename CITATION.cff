@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, dataset audit manifests, or experimental outputs, please cite the repository and manuscript below."
+title: "Leakage-Free Comparative Evaluation and Explainability Analysis of Transfer Learning Convolutional Neural Networks for Tomato Leaf Disease and Nutrient Deficiency Classification"
+type: software
+authors:
+  - family-names: "M"
+    given-names: "Sai Prashanth"
+    email: "sp7242@srmist.edu.in"
+    affiliation: "Department of Computer Science and Engineering (AI & ML), SRM Institute of Science and Technology, Ramapuram Campus, Chennai, Tamil Nadu, India"
+  - family-names: "M"
+    given-names: "Mohan"
+    email: "mohanm6@srmist.edu.in"
+    affiliation: "Department of Computer Science and Engineering (AI & ML), SRM Institute of Science and Technology, Ramapuram Campus, Chennai, Tamil Nadu, India"
+repository-code: "https://github.com/thesaiprashanth/tomato-village-benchmark"
+url: "https://github.com/thesaiprashanth/tomato-village-benchmark"
+license: MIT
+version: "1.0.0"
+keywords:
+  - tomato leaf disease classification
+  - data leakage audit
+  - transfer learning
+  - convolutional neural networks
+  - StratifiedGroupKFold
+  - class imbalance
+  - Grad-CAM
+  - open-set evaluation
+  - Apple Silicon MPS
+  - reproducible machine learning
+references:
+  - type: article
+    title: "Tomato-Village: A dataset for end-to-end tomato disease detection in a real-world environment"
+    authors:
+      - family-names: "Gehlot"
+        given-names: "Mamta"
+      - family-names: "Saxena"
+        given-names: "Rajesh Kumar"
+      - family-names: "Gandhi"
+        given-names: "Gopal Chandra"
+    journal: "Multimedia Systems"
+    volume: "29"
+    year: 2023
+    pages: "3305-3328"
+    doi: "10.1007/s00530-023-01158-y"
+    url: "https://github.com/mamta-joshi-gehlot/Tomato-Village"

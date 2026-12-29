@@ -1,0 +1,15 @@
+# Dataset Audit & Leakage-Free Split Protocol
+
+## 1. Upstream Provenance & Accounting
+The raw dataset (`Tomato-Village`, Gehlot et al., *Multimedia Systems*, 2023) contains `4,525` image files plus `1` non-image file (`desktop.ini`) across eight directories (`Early_blight`, `Healthy`, `Late_blight`, `Leaf Miner`, `Magnesium Deficiency`, `Nitrogen Deficiency`, `Pottassium Deficiency`, `Spotted Wilt Virus`), originally split into `train=3,162`, `val=902`, `test=461`.
+
+## 2. Duplicate & Burst-Cluster Forensic Methodology
+Detailed inspection (`dataset_audit/provenance/DATASET_FORENSIC_AUDIT.md`) identified two leakage layers:
+1. **Offline Augmentation Leakage (`_1.._7` suffixes):** `2,422` files in five classes (`Early_blight`, `Late_blight`, `Magnesium Deficiency`, `Nitrogen Deficiency`, `Pottassium Deficiency`) are offline transformations sharing exact EXIF timestamps (`0 s` delta) and base filename stems across `train`, `val`, and `test`. In those five classes, **282 / 282 test images** leaked back to training or validation.
+2. **Camera Burst Clusters:** Among the remaining `2,103` original camera captures, perceptual hash (`dHash`, `pHash`, orientation-invariant `dHash`) and EXIF capture-time deltas identified near-identical burst shots captured seconds apart, plus **40 Category C borderline pairs** across `Healthy` (`3`), `Late_blight` (`4`), `Leaf Miner` (`23`), and `Spotted Wilt Virus` (`10`).
+
+## 3. Grouping, Exclusion & Split Rules
+1. **Offline Variant Exclusion:** All `2,422` `_1.._7` derived images are recorded in `manifests/excluded_images.csv` (`offline_augmented_variant`) and strictly rejected at data-loading time by `training/data.py`.
+2. **Conservative Union Clustering (`Cat A+B+C`):** All Category A/B burst clusters linked by any of the 40 Category C borderline pairs are merged into a single connected component (`conservative_group_id`) via `manifests/generate_leakage_free_splits.py`, producing `1,970` primary groups and `8` Potassium Deficiency groups (`1,978` total in `manifests/burst_clusters.csv`). A leave-Cat-C-out sensitivity check (`evaluation/metrics/cat_c_sensitivity.csv`, excluding `79` images across Cat-C-merged groups) confirms accuracy and Macro F1 shift by `<= 0.0026`.
+3. **Potassium Deficiency Isolation (Alternative C):** Because `Pottassium Deficiency` has only `9` original photos (`8` independent clusters), it cannot populate 5 statistically meaningful grouped folds. It is preserved separately in `manifests/potassium_exploratory_manifest.csv` and evaluated strictly as an open-set / 8-fold LOCO stress test (`open_set_evaluation/`). Original upstream spelling (`Pottassium Deficiency`) is retained for disk path resolution, while `Potassium Deficiency` is used in normalized labels.
+4. **Five-Fold `StratifiedGroupKFold`:** Generated with `n_splits=5`, `shuffle=True`, `random_state=42` grouped by `conservative_group_id`. For outer fold $k \in \{1..5\}$, fold $k$ is held-out `test`, fold $(k \bmod 5) + 1$ is `val`, and the remaining 3 folds form `train`. All models and seeds (`42, 123, 2026`) share identical split CSVs (`manifests/fold_splits/cross_validation_splits.csv`).

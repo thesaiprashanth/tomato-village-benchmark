@@ -1,0 +1,36 @@
+# Byte-compiled / cached Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Raw external dataset images and local Grad-CAM leaf crops (download/regenerate locally)
+dataset/
+explainability/gradcam/local_visuals/
+
+# Large binary model checkpoints (excluded from default git tree; weights reproducible via training)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary outputs created during local test runs
+*.tmp
+*.bak
+.pytest_cache/
+.mypy_cache/
