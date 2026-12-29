@@ -246,13 +246,15 @@ def plot_fig5_efficiency_pareto() -> None:
         "densenet121": (-58, 14),
     }
 
+    from decimal import Decimal, ROUND_HALF_UP
+
     for m in SUPPORTED_MODELS:
         p = perf[m]
         l = lat[m]
         f1 = float(p["fold_test_f1_mean"])
         f1_sd = float(p["fold_test_f1_sd"])
         e2e_ms = float(l["mps_e2e_median_ms"])
-        fwd_ms = float(l["mps_b1_median_ms"])
+        fwd_str = str(Decimal(str(l["mps_b1_median_ms"])).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
         gflops = float(l["gflops_224"])
         size_mb = float(l["checkpoint_disk_mib"])
         params_m = float(l["total_params"]) / 1e6
@@ -266,7 +268,7 @@ def plot_fig5_efficiency_pareto() -> None:
 
         axes[1].errorbar(
             gflops, f1, yerr=f1_sd, fmt="s", color=PALETTE[m], markersize=6 + params_m * 0.85,
-            capsize=3, label=f"{MODEL_SPECS[m]['display_name']} (Fwd={fwd_ms:.2f} ms)"
+            capsize=3, label=f"{MODEL_SPECS[m]['display_name']} (Fwd={fwd_str} ms)"
         )
         axes[1].annotate(MODEL_SPECS[m]["display_name"], (gflops, f1), textcoords="offset points", xytext=offsets_b[m], fontsize=8.2)
 
